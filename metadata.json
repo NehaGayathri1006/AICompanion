@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Lumina Learn: AI Companion",
+  "description": "An intelligent learning ecosystem for students featuring AI-powered tutoring, global collaboration rooms, and gamified progress tracking.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
